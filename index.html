@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Mathi's Dental Expertz, Kovilpatti</title>
+<meta name="description" content="Dr Mathi's Dental Expertz Advanced Dentistry and Implant Centre in Kovilpatti, Tamil Nadu. Rated 4.9 on Google from 209 reviews. Call, message on WhatsApp or request an appointment.">
+<meta name="color-scheme" content="light">
+<style>
+:root{
+  --accent:#0f766e;
+  --accent-dark:#0b5c56;
+  --accent-soft:#e8f4f2;
+  --ink:#1c2b2a;
+  --muted:#5a6b69;
+  --line:#dbe6e4;
+  --bg:#ffffff;
+  --star:#e8a317;
+  --ph:#9a5b00;
+  --ph-bg:#fff6e0;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{overflow-x:hidden;max-width:100%}
+body{overflow-x:clip;max-width:100%;overflow-wrap:break-word}
+img,svg,video,iframe,table{max-width:100%}
+.two>*,.loc>*,form>*,.row>*{min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Tamil",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:1rem;-webkit-text-size-adjust:100%}
+a{color:var(--accent-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,9vw,3.4rem);font-weight:750;margin-bottom:.15em}
+.sub{font-size:clamp(1.1rem,4.5vw,1.5rem);font-weight:500;color:var(--accent-dark);margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,5vw,2rem);font-weight:700}
+h3{font-size:1.05rem;font-weight:650}
+p{margin:0 0 1em}
+.muted{color:var(--muted)}
+
+.ph{background:var(--ph-bg);color:var(--ph);border:1px dashed #e3b34d;border-radius:6px;padding:0 .4em;font-weight:600;white-space:normal;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font-weight:750;color:var(--ink);text-decoration:none;font-size:1rem;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar nav{display:none;gap:20px;flex:none}
+.bar nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.bar nav a:hover{color:var(--accent-dark)}
+@media(min-width:960px){.bar nav{display:flex}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font:inherit;font-weight:650;text-decoration:none;cursor:pointer;border:2px solid var(--accent);transition:background .15s,color .15s}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+.btn-ghost{background:#fff;color:var(--accent-dark)}
+.btn-ghost:hover{background:var(--accent-soft)}
+.btn-sm{min-height:40px;padding:0 16px;font-size:.95rem;flex:none}
+
+.hero{background:var(--accent-soft);padding:44px 0 52px;border-bottom:1px solid var(--line)}
+.hero .cat{margin:0 0 12px;color:var(--accent-dark);font-weight:600}
+.hero .place{font-size:1.05rem;color:var(--muted);margin:0 0 24px;max-width:36ch}
+.actions{display:flex;flex-direction:column;gap:12px;max-width:420px}
+@media(min-width:520px){.actions{flex-direction:row;max-width:none}}
+.chip{display:inline-flex;align-items:center;gap:8px;margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 12px;text-decoration:none;color:var(--ink);font-size:.95rem}
+.chip strong{font-size:1.05rem}
+
+.stars{--pct:98%;display:inline-block;font-size:1.15rem;letter-spacing:2px;line-height:1;background:linear-gradient(90deg,var(--star) var(--pct),#d9d9d9 var(--pct));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+
+.two{display:grid;gap:28px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr;gap:48px}}
+.doctor{border-left:4px solid var(--accent);padding:4px 0 4px 16px;margin-top:20px}
+.doctor p{margin:0}
+.svc{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.svc li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.svc li::before{content:"";flex:none;width:10px;height:10px;margin-top:.5em;border-radius:50%;background:var(--accent)}
+
+.alt{background:#f7faf9;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+table{width:100%;max-width:480px;border-collapse:collapse}
+th,td{text-align:left;padding:12px 4px;border-bottom:1px solid var(--line);font-weight:500}
+th{font-weight:650}
+td{text-align:right}
+
+.badge{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;max-width:480px}
+.badge .num{font-size:3rem;font-weight:750;line-height:1;color:var(--accent-dark)}
+.badge .stars{font-size:1.4rem}
+.badge p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+
+.loc{display:grid;gap:20px;align-items:start}
+@media(min-width:760px){.loc{grid-template-columns:1fr 1fr}}
+.pin{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.pin address{font-style:normal;font-size:1.1rem;margin-bottom:18px}
+
+form{display:grid;gap:16px;max-width:560px}
+.row{display:grid;gap:16px}
+@media(min-width:520px){.row{grid-template-columns:1fr 1fr}}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:6px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;font:inherit;color:var(--ink);background:#fff;border:1.5px solid #b9cbc8;border-radius:10px}
+textarea{min-height:100px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.note{font-size:.9rem;color:var(--muted);margin:0}
+#status{min-height:1.5em;font-weight:600;margin:0}
+#status.err{color:#a32424}
+#status.ok{color:var(--accent-dark)}
+
+footer{background:var(--ink);color:#d5e2e0;padding:36px 0 96px}
+footer a{color:#fff}
+footer .name{font-weight:750;font-size:1.05rem;color:#fff;margin:0 0 6px}
+footer p{margin:0 0 6px;font-size:.95rem}
+footer small{display:block;margin-top:18px;color:#9fb3b0}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line)}
+.dock .btn{flex:1}
+@media(min-width:720px){.dock{display:none}footer{padding-bottom:36px}}
+
+#toast{position:fixed;left:50%;bottom:88px;transform:translateX(-50%);z-index:30;max-width:90%;background:var(--ink);color:#fff;padding:12px 16px;border-radius:10px;font-size:.95rem;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Dr Mathi's Dental Expertz</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#hours">Hours</a>
+      <a href="#location">Location</a>
+      <a href="#appointment">Appointment</a>
+    </nav>
+    <a class="btn btn-primary btn-sm js-call" href="#">Call</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <p class="cat">Dental clinic in Kovilpatti</p>
+    <h1>Dr Mathi's Dental Expertz</h1>
+    <p class="sub">Advanced Dentistry and Implant Centre</p>
+    <p class="place">Ettayapuram Rd, Kovilpatti, Tamil Nadu.</p>
+    <div class="actions">
+      <a class="btn btn-primary js-call" href="#">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        Call now
+      </a>
+      <a class="btn btn-ghost js-wa" href="#">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.46-.72-1.7-.8s-.4-.12-.56.12-.64.8-.8.97-.3.18-.55.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.72-1.33a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.35-.77-1.85s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.66.31 2.8 2.8 0 0 0-.87 2.08 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.75 3 .63a2.5 2.5 0 0 0 1.65-1.17 2 2 0 0 0 .14-1.17c-.06-.1-.22-.16-.47-.28z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+    <a class="chip" href="#rating" aria-label="Rated 4.9 from 209 Google reviews">
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <span><strong>4.9</strong> from 209 Google reviews</span>
+    </a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <h2>About the clinic</h2>
+      <p>Dr Mathi's Dental Expertz Advanced Dentistry and Implant Centre is a dental clinic in Kovilpatti, Tamil Nadu. Patients rate it 4.9 out of 5 across 209 Google reviews.</p>
+      <p><span class="ph">[Add a short description of the clinic, its approach and how long it has served the area.]</span></p>
+    </div>
+    <div class="doctor">
+      <h3><span class="ph">[Doctor name]</span></h3>
+      <p><span class="ph">[Degrees and registration]</span></p>
+      <p class="muted"><span class="ph">[Specialisation / experience]</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <h2>Services</h2>
+    <p class="muted">Add the treatments the clinic offers.</p>
+    <ul class="svc">
+      <li><span class="ph">[Service 1]</span></li>
+      <li><span class="ph">[Service 2]</span></li>
+      <li><span class="ph">[Service 3]</span></li>
+      <li><span class="ph">[Service 4]</span></li>
+      <li><span class="ph">[Service 5]</span></li>
+      <li><span class="ph">[Service 6]</span></li>
+      <li><span class="ph">[Service 7]</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="hours">
+  <div class="wrap">
+    <h2>Opening hours</h2>
+    <table>
+      <tbody>
+        <tr><th scope="row">Monday</th><td><span class="ph">[hours]</span></td></tr>
+        <tr><th scope="row">Tuesday</th><td><span class="ph">[hours]</span></td></tr>
+        <tr><th scope="row">Wednesday</th><td><span class="ph">[hours]</span></td></tr>
+        <tr><th scope="row">Thursday</th><td><span class="ph">[hours]</span></td></tr>
+        <tr><th scope="row">Friday</th><td><span class="ph">[hours]</span></td></tr>
+        <tr><th scope="row">Saturday</th><td><span class="ph">[hours]</span></td></tr>
+        <tr><th scope="row">Sunday</th><td><span class="ph">[hours]</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="rating" class="alt">
+  <div class="wrap">
+    <h2>What patients say on Google</h2>
+    <div class="badge">
+      <span class="num">4.9</span>
+      <div>
+        <span class="stars" role="img" aria-label="4.9 out of 5 stars">★★★★★</span>
+        <p>Based on 209 Google reviews</p>
+      </div>
+    </div>
+    <p style="margin-top:16px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Dr+Mathi%27s+Dental+Expertz+Head+post+office+Quaters+48+Ettayapuram+Rd+Kovilpatti+Tamil+Nadu" target="_blank" rel="noopener">Read the reviews on Google Maps</a></p>
+  </div>
+</section>
+
+<section id="location">
+  <div class="wrap">
+    <h2>Find us</h2>
+    <div class="loc">
+      <div class="pin">
+        <address>Head post office Quaters, 48,<br>Ettayapuram Rd, opposite Kovilpatti,<br>Tamil Nadu, India</address>
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Dr+Mathi%27s+Dental+Expertz+Head+post+office+Quaters+48+Ettayapuram+Rd+Kovilpatti+Tamil+Nadu" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <p class="muted">Opening the link starts navigation from your current location in Google Maps.</p>
+    </div>
+  </div>
+</section>
+
+<section id="appointment" class="alt">
+  <div class="wrap">
+    <h2>Request an appointment</h2>
+    <p class="muted">Tell us when you would like to visit. The clinic will confirm the time with you.</p>
+    <form id="form" novalidate>
+      <div>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+      </div>
+      <div class="row">
+        <div>
+          <label for="date">Preferred date</label>
+          <input id="date" name="date" type="date" required>
+        </div>
+        <div>
+          <label for="time">Preferred time</label>
+          <select id="time" name="time" required>
+            <option value="">Select</option>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+          </select>
+        </div>
+      </div>
+      <div>
+        <label for="reason">Reason for visit (optional)</label>
+        <textarea id="reason" name="reason"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">Send request on WhatsApp</button>
+      <p id="status" role="status" aria-live="polite"></p>
+      <p class="note">This sends your request as a WhatsApp message to the clinic. For emergencies, call the clinic or go to the nearest hospital.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="name">Dr Mathi's Dental Expertz Advanced Dentistry and Implant Centre</p>
+    <p>Dental clinic</p>
+    <p>Head post office Quaters, 48, Ettayapuram Rd, opposite Kovilpatti, Tamil Nadu, India</p>
+    <p>Phone: <a class="js-call js-call-text" href="#">+91 63749 67105</a></p>
+    <p>Rated 4.9 from 209 Google reviews</p>
+    <small>&copy; <span id="yr">2026</span> Dr Mathi's Dental Expertz</small>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn-primary js-call" href="#">Call now</a>
+  <a class="btn btn-ghost js-wa" href="#">WhatsApp</a>
+</div>
+<div id="toast" role="status"></div>
+
+<script>
+/* ---------- EDIT THESE ---------- */
+var CONFIG = {
+  phoneDisplay: "+91 63749 67105",
+  phoneDigits: "916374967105",   // digits only, with country code
+  waGreeting: "Hello, I would like to ask about an appointment."
+};
+/* -------------------------------- */
+
+(function () {
+  var hasPhone = /^\d{10,15}$/.test(CONFIG.phoneDigits);
+  var toastEl = document.getElementById("toast"), toastTimer;
+
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 3200);
+  }
+  function waUrl(text) {
+    return "https://wa.me/" + CONFIG.phoneDigits + "?text=" + encodeURIComponent(text);
+  }
+
+  var calls = document.querySelectorAll(".js-call");
+  var was = document.querySelectorAll(".js-wa");
+  var i;
+
+  if (hasPhone) {
+    for (i = 0; i < calls.length; i++) calls[i].href = "tel:+" + CONFIG.phoneDigits;
+    for (i = 0; i < was.length; i++) {
+      was[i].href = waUrl(CONFIG.waGreeting);
+      was[i].target = "_blank";
+      was[i].rel = "noopener";
+    }
+    if (CONFIG.phoneDisplay) {
+      var ft = document.querySelector(".js-call-text");
+      if (ft) ft.textContent = CONFIG.phoneDisplay;
+    }
+  } else {
+    var needPhone = function (e) {
+      e.preventDefault();
+      toast("Phone number not added yet. Set it in CONFIG at the top of the script.");
+    };
+    for (i = 0; i < calls.length; i++) calls[i].addEventListener("click", needPhone);
+    for (i = 0; i < was.length; i++) was[i].addEventListener("click", needPhone);
+  }
+
+  var d = new Date();
+  var iso = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  document.getElementById("date").min = iso;
+  document.getElementById("yr").textContent = d.getFullYear();
+
+  var form = document.getElementById("form");
+  var status = document.getElementById("status");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    status.className = "";
+    var f = form.elements;
+    var name = f.name.value.trim(), phone = f.phone.value.trim();
+
+    if (!name) { status.className = "err"; status.textContent = "Enter your name."; f.name.focus(); return; }
+    if (phone.replace(/\D/g, "").length < 10) { status.className = "err"; status.textContent = "Enter a phone number with at least 10 digits."; f.phone.focus(); return; }
+    if (!f.date.value) { status.className = "err"; status.textContent = "Choose a preferred date."; f.date.focus(); return; }
+    if (!f.time.value) { status.className = "err"; status.textContent = "Choose a preferred time."; f.time.focus(); return; }
+
+    if (!hasPhone) {
+      status.className = "err";
+      status.textContent = "The clinic’s WhatsApp number is not set yet, so this request can’t be sent.";
+      return;
+    }
+
+    var msg = "Appointment request\n" +
+      "Name: " + name + "\n" +
+      "Phone: " + phone + "\n" +
+      "Preferred date: " + f.date.value + "\n" +
+      "Preferred time: " + f.time.value +
+      (f.reason.value.trim() ? "\nReason: " + f.reason.value.trim() : "");
+
+    status.className = "ok";
+    status.textContent = "Opening WhatsApp with your request. Press send there to finish.";
+    window.open(waUrl(msg), "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>
